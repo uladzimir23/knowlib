@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.turbo/
+.astro/
+*.log
+.DS_Store
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+
+# Editor
+.idea/
+.vscode/
+!.vscode/settings.json.example
+
+# Generated
+registry/generated/
